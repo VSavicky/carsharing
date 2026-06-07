@@ -1,0 +1,28 @@
+{
+  "functions": {
+    "source": "functions"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "carsharing-6c268",
+          "appId": "1:169237035809:android:70d27da9db85be55881c60",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "carsharing-6c268",
+          "configurations": {
+            "android": "1:169237035809:android:70d27da9db85be55881c60",
+            "ios": "1:169237035809:ios:7dbc0c7d3ca2fdc6881c60",
+            "macos": "1:169237035809:ios:7dbc0c7d3ca2fdc6881c60",
+            "web": "1:169237035809:web:829e07783debc363881c60",
+            "windows": "1:169237035809:web:f5bfc102d13d40a4881c60"
+          }
+        }
+      }
+    }
+  }
+}
